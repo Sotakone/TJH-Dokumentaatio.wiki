@@ -1,8 +1,8 @@
-Käyttöjärjestelmä
+## Käyttöjärjestelmä
 
 Käyttöjärjestelmäksi asennettiin CentOS 8 64 bit (CentOS-8.2.2004-x86_64-dvd1.iso).
 
-Tietokantapalvelin
+## Tietokantapalvelin
 
 Tietokantapalvelimeksi asennettiin PostgreSQL versio 12
 
